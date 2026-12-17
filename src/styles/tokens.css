@@ -1,0 +1,63 @@
+:root {
+  --primary: #1f6db2;
+  --primary-rgb: 31, 109, 178;
+  --secondary: #0d7858;
+  --success: #09800f;
+  --info: #1976d2;
+  --warning: #e67e22;
+  --danger: #e74c3c;
+  --purple: #7b2cbf;
+  --orange: #e85d04;
+  --teal: #0d9488;
+  --dark: #0b0d0e;
+  --light: #eef2f7;
+  --white: #ffffff;
+  --body-bg: #f8fafb;
+  --border-color: #e2e8f0;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-300: #cbd5e1;
+  --gray-400: #94a3b8;
+  --gray-500: #64748b;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --card-bg: #ffffff;
+  --card-radius: 5px;
+  --card-shadow: 0 4px 14px 0 rgba(238, 238, 238, 0.25);
+  --sidenav-width: 240px;
+  --sidenav-width-sm: 70px;
+  --topbar-height: 56px;
+  --topbar-bg: #ffffff;
+  --menu-bg: #0b0d0e;
+  --menu-item-color: #ffffff;
+  --menu-title-color: #ffffff;
+  --menu-item-active-bg: #1f6db2;
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+[data-theme='dark'] {
+  --body-bg: #121416;
+  --card-bg: #1a1d1f;
+  --topbar-bg: #1a1d1f;
+  --border-color: #2a2e32;
+  --text: #eef2f7;
+  --text-muted: #94a3b8;
+  --gray-100: #1e2226;
+  --gray-200: #2a2e32;
+  --light: #1e2226;
+  --card-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.35);
+}
+
+html.sidebar-dark {
+  --menu-bg: #0b0d0e;
+}
+
+html.sidebar-light {
+  --menu-bg: #ffffff;
+  --menu-item-color: #334155;
+  --menu-title-color: #64748b;
+}

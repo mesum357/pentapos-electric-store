@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+@import './styles/tokens.css';
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-success: var(--success);
+  --color-info: var(--info);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-purple: var(--purple);
+  --color-orange: var(--orange);
+  --color-teal: var(--teal);
+  --color-dark: var(--dark);
+  --color-light: var(--light);
+  --color-body: var(--body-bg);
+  --color-border: var(--border-color);
+  --color-muted: var(--text-muted);
+  --color-card: var(--card-bg);
+  --font-sans: var(--font-sans);
+  --shadow-card: var(--card-shadow);
+  --radius-card: var(--card-radius);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--body-bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.card-surface {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+
+.sidebar-nav {
+  color: #ffffff !important;
+}
+
+.sidebar-nav a,
+.sidebar-nav button,
+.sidebar-nav span,
+.sidebar-nav svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav button:hover {
+  color: #ffffff !important;
+}
+
+html.sidebar-light .sidebar-nav,
+html.sidebar-light .sidebar-nav a,
+html.sidebar-light .sidebar-nav button,
+html.sidebar-light .sidebar-nav span,
+html.sidebar-light .sidebar-nav svg {
+  color: #334155 !important;
+  stroke: #334155 !important;
+}
+
+.page-wrapper {
+  min-height: calc(100dvh - var(--topbar-height));
+  padding: 24px;
+}
+
+@media (max-width: 991px) {
+  .page-wrapper {
+    padding: 16px;
+  }
+}
+
+.invoice-sheet {
+  width: 100%;
+  max-width: 210mm;
+  padding: 18px 20px 28px;
+  box-shadow: 0 0 0 1px rgba(20, 60, 100, 0.08);
+}
+
+.product-qr-print {
+  padding: 8px;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .receipt-print-root,
+  .receipt-print-root *,
+  .product-qr-print,
+  .product-qr-print * {
+    visibility: visible !important;
+  }
+
+  .receipt-print-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+  .product-qr-print {
+    position: absolute;
+    left: 50%;
+    top: 20%;
+    transform: translateX(-50%);
+  }
+
+  .invoice-sheet {
+    box-shadow: none;
+    max-width: none;
+    padding: 0;
+  }
+}
